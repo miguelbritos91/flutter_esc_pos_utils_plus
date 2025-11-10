@@ -10,3 +10,5 @@ export './src/pos_styles.dart';
 export './src/qrcode.dart';
 export './src/generator.dart';
 export './src/extensions.dart';
+export './src/pdf417.dart';
+export './src/network_printer.dart';
