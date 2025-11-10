@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:typed_data' show Uint8List;
+import 'package:esc_pos_utils_plus/src/pdf417.dart';
 import 'package:flutter/services.dart';
 import 'package:image/image.dart';
 import 'package:esc_pos_utils_plus/esc_pos_utils_plus.dart';
@@ -801,6 +802,28 @@ class Generator {
     bytes += _text(textBytes, styles: styles, maxCharsPerLine: maxCharsPerLine);
     // Ensure at least one line break after the text
     bytes += emptyLines(linesAfter + 1);
+    return bytes;
+  }
+
+  /// Print a PDF417
+  List<int> pdf417code(String text,
+      {PosAlign align = PosAlign.center,
+      PDF417Size sizeW = PDF417Size.size2,
+      PDF417Size sizeH = PDF417Size.size2,
+      PDF417SizeCol sizeCol = PDF417SizeCol.size0,
+      PDF417SizeRow sizeRow = PDF417SizeRow.size0,
+      PDF417Correction level = PDF417Correction.L}) {
+    List<int> bytes = [];
+    // Set alignment
+    bytes += setStyles(PosStyles().copyWith(align: align));
+    PDF417Code pdf417 = PDF417Code(text, {
+      sizeW: sizeW,
+      sizeH: sizeH,
+      sizeCol: sizeCol,
+      sizeRow: sizeRow,
+      level: level
+    });
+    bytes += pdf417.bytes;
     return bytes;
   }
   // ************************ (end) Public command generators ************************

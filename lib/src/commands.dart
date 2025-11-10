@@ -59,3 +59,6 @@ const cCashDrawerPin5 = '${esc}p130';
 // QR Code
 const cQrHeader = '$gs(k';
 const cControlHeader = '$gs(K';
+
+// PDF417
+const cPDF417Header = '$gs(k';
