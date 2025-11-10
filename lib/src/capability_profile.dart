@@ -11,6 +11,7 @@ class CodePage {
 }
 
 class CapabilityProfile {
+  CapabilityProfile(this.name, this.codePages);
   CapabilityProfile._internal(this.name, this.codePages);
 
   /// [ensureProfileLoaded]
