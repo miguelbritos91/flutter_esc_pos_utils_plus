@@ -173,3 +173,16 @@ final profiles = await CapabilityProfile.getAvailableProfiles();
 - Test your printer and add it in the table: [Wifi/Network printer](https://github.com/andrey-ushakov/esc_pos_printer/blob/master/printers.md) or [Bluetooth printer](https://github.com/andrey-ushakov/esc_pos_bluetooth/blob/master/printers.md)
 - Test and report bugs
 - Share your ideas about what could be improved (code optimization, new features...)
+
+🙌 Acknowledgements
+
+This package is based on the original esc_pos_utils
+
+by Andrey U. (© 2020), licensed under the BSD 3-Clause License.
+Modifications © 2025 by Miguel Britos, including added PDF417 printing support.
+
+🪪 License
+
+Licensed under the BSD 3-Clause License.
+See the LICENSE
+ file for details.
