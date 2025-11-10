@@ -174,15 +174,15 @@ final profiles = await CapabilityProfile.getAvailableProfiles();
 - Test and report bugs
 - Share your ideas about what could be improved (code optimization, new features...)
 
-🙌 Acknowledgements
+## 🙌 Acknowledgements
 
 This package is based on the original esc_pos_utils
 
 by Andrey U. (© 2020), licensed under the BSD 3-Clause License.
 Modifications © 2025 by Miguel Britos, including added PDF417 printing support.
 
-🪪 License
+## 🪪 License
 
 Licensed under the BSD 3-Clause License.
-See the LICENSE
- file for details.
+See the [LICENSE](./LICENSE)
+file for details.
